@@ -19,7 +19,7 @@
     "restore:rehearsal": "node scripts/restore-rehearsal.mjs"
   },
   "dependencies": {
-    "node-pg-migrate": "9.0.0",
+    "node-pg-migrate": "9.0.1",
     "pg": "8.23.0"
   },
   "devDependencies": {
